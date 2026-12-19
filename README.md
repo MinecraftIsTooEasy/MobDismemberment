@@ -12,8 +12,7 @@ Keep in mind that this mod isn't perfect yet, it has some known minor bugs and m
 
 ## Update v1.0.0 plans:
 - Test server compatibility
-- Add missing mob models support: SnowMan, IronGolem, EnderDragon, Horse, Giant Zombie and Wither + models from other mods if any important ones would be found
-- Fix how Villager gib spawns, right now it spawns only and only if there's no Zombie nearby, yet it must check not for nearby mobs but for conversion to Zombie Villager
+- Add missing mob models support: EnderDragon, Giant Zombie + models from other mods if any important ones would be found
 - Add Bat wing parts gib, right now Bat drop only head gib and body gib
 
 ### Long term plans:

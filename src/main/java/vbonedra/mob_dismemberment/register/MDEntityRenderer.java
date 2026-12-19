@@ -32,14 +32,14 @@ public class MDEntityRenderer {
         registry.register(EntityGibMagmaCube.class, new RenderGibMagmaCube());
         registry.register(EntityGibArachnid.class, new RenderGibBase(new ModelGibArachnid(), new ResourceLocation("textures/entity/spider/spider.png")));
         registry.register(EntityGibBat.class, new RenderGibBase(new ModelGibBat(), new ResourceLocation("textures/entity/bat.png")));
-//        registry.register(EntityGibSnowMan.class, new RenderGibBase(new ModelGibSnowMan(), new ResourceLocation("textures/entity/snowman.png")));
+        registry.register(EntityGibSnowMan.class, new RenderGibBase(new ModelGibSnowMan(), new ResourceLocation("textures/entity/snowman.png")));
         registry.register(EntityGibVillager.class, new RenderGibBase(new ModelGibVillager(), new ResourceLocation("textures/entity/villager/villager.png")));
-//        registry.register(EntityGibWither.class, new RenderGibBase(new ModelGibWither(), new ResourceLocation("textures/entity/wither/wither.png")));
+        registry.register(EntityGibWither.class, new RenderGibBase(new ModelGibWither(), new ResourceLocation("textures/entity/wither/wither.png")));
         registry.register(EntityGibZombieVillager.class, new RenderGibBase(new ModelGibZombieVillager(), new ResourceLocation("textures/entity/zombie/villager.png")));
         registry.register(EntityGibZombie.class, new RenderGibBase(new ModelGibZombie(), new ResourceLocation("textures/entity/zombie/zombie.png")));
         registry.register(EntityGibWitch.class, new RenderGibBase(new ModelGibWitch(), new ResourceLocation("textures/entity/witch.png")));
-//        registry.register(EntityGibIronGolem.class, new RenderGibBase(new ModelGibIronGolem(), new ResourceLocation("textures/entity/iron_golem.png")));
-//        registry.register(EntityGibHorse.class, new RenderGibBase(new ModelGibHorse(), new ResourceLocation("textures/entity/horse/horse.png")));
+        registry.register(EntityGibIronGolem.class, new RenderGibBase(new ModelGibIronGolem(), new ResourceLocation("textures/entity/iron_golem.png")));
+        registry.register(EntityGibHorse.class, new RenderGibBase(new ModelGibHorse(), new ResourceLocation("textures/entity/horse/horse.png")));
 //        registry.register(EntityGibDragon.class, new RenderGibBase(new ModelGibDragon(), new ResourceLocation("textures/entity/enderdragon/dragon.png")));
     }
 }

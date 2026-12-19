@@ -59,7 +59,7 @@ public class EntityGibList {
         if (renderClass == RenderBlackWidowSpider.class) return new GibData(EntityGibArachnid.class, new int[]{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}, true, 0.5F, 0.5F, 0.0F, 1, 1.2F);
         if (RenderArachnid.class.isAssignableFrom(renderClass)) return new GibData(EntityGibArachnid.class, new int[]{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}, true, 0.5F, 0.5F, 0.0F, 1, 1.2F);
         if (renderClass == RenderBat.class) return new GibData(EntityGibBat.class, new int[]{0, 1}, true, 1.0F, 0.0F, 0.0F, 1, 0.7F);
-//        if (renderClass == RenderSnowMan.class) return new GibData(EntityGibSnowMan.class, new int[]{0, 1, 2, 3, 4, 5}, false, 0.0F, 0.0F, 0.0F, 0, 1.2F);
+        if (renderClass == RenderSnowMan.class) return new GibData(EntityGibSnowMan.class, new int[]{0, 1, 2, 3, 4}, true, 1.0F, 1.0F, 1.0F, 0, 1.2F);
 
         if (renderClass == RenderZombie.class) {
             if (living instanceof EntityZombie zombie) {
@@ -69,13 +69,13 @@ public class EntityGibList {
             }
             return new GibData(EntityGibZombie.class, new int[]{0, 1, 2, 3, 4, 5}, true, 0.9F, 0.0F, 0.1F, 1, 1.2F);
         }
-//
+
 //        if (renderClass == RenderGiantZombie.class) return new GibData(EntityGibZombie.class, new int[]{0, 1, 2, 3, 4, 5}, true, 0.2F, 0.3F, 0.2F, 1, 1.2F);
         if (renderClass == RenderVillager.class) return new GibData(EntityGibVillager.class, new int[]{0, 1, 2, 3, 4, 5}, true, 1.0F, 0.0F, 0.0F, 1, 1.2F);
-//        if (renderClass == RenderWither.class) return new GibData(EntityGibWither.class, new int[]{0, 1, 2, 3, 4}, false, 0.0F, 0.0F, 0.0F, 0, 1.2F);
+        if (renderClass == RenderWither.class) return new GibData(EntityGibWither.class, new int[]{0, 1, 2, 3, 4, 5}, false, 0.0F, 0.0F, 0.0F, 0, 1.2F);
         if (renderClass == RenderWitch.class) return new GibData(EntityGibWitch.class, new int[]{0, 1, 2, 3, 4, 5}, true, 1.0F, 0.0F, 0.0F, 1, 1.2F);
-//        if (renderClass == RenderIronGolem.class) return new GibData(EntityGibIronGolem.class, new int[]{0, 1, 2, 3, 4, 5, 6}, false, 0.0F, 0.0F, 0.0F, 0, 1.2F);
-//        if (renderClass == RenderHorse.class) return new GibData(EntityGibHorse.class, new int[]{0, 1, 2, 3, 4, 5, 6, 7}, true, 1.0F, 0.0F, 0.0F, 3, 1.2F);
+        if (renderClass == RenderIronGolem.class) return new GibData(EntityGibIronGolem.class, new int[]{0, 1, 2, 3, 4, 5, 6, 7}, false, 0.0F, 0.0F, 0.0F, 0, 1.2F);
+        if (renderClass == RenderHorse.class) return new GibData(EntityGibHorse.class, new int[]{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}, true, 1.0F, 0.0F, 0.0F, 3, 1.2F);
 //        if (renderClass == RenderDragon.class) return new GibData(EntityGibDragon.class, new int[]{0, 1, 2, 3, 4, 5, 6, 7, 8}, true, 0.3F, 0.0F, 0.3F, 10, 2.2F);
 
         // TODO: add fallback meat clump gibs

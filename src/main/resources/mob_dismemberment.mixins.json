@@ -5,6 +5,7 @@
   "target": "DEFAULT",
   "mixins": [
     "EntityLivingBaseMixin",
+    "EntityZombieMixin",
     "MinecraftMixin"
   ],
   "injectors": {

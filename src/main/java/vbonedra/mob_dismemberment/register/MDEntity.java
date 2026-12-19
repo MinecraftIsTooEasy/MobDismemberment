@@ -28,14 +28,14 @@ public class MDEntity {
         registry.register(EntityGibMagmaCube.class, MobDismembermentMod.MOD_ID, "EntityGibMagmaCube", IdUtil.getNextEntityID());
         registry.register(EntityGibArachnid.class, MobDismembermentMod.MOD_ID, "EntityGibArachnid", IdUtil.getNextEntityID());
         registry.register(EntityGibBat.class, MobDismembermentMod.MOD_ID, "EntityGibBat", IdUtil.getNextEntityID());
-//        registry.register(EntityGibSnowMan.class, MobDismembermentMod.MOD_ID, "EntityGibSnowMan", IdUtil.getNextEntityID());
+        registry.register(EntityGibSnowMan.class, MobDismembermentMod.MOD_ID, "EntityGibSnowMan", IdUtil.getNextEntityID());
         registry.register(EntityGibVillager.class, MobDismembermentMod.MOD_ID, "EntityGibVillager", IdUtil.getNextEntityID());
-//        registry.register(EntityGibWither.class, MobDismembermentMod.MOD_ID, "EntityGibWither", IdUtil.getNextEntityID());
+        registry.register(EntityGibWither.class, MobDismembermentMod.MOD_ID, "EntityGibWither", IdUtil.getNextEntityID());
         registry.register(EntityGibZombieVillager.class, MobDismembermentMod.MOD_ID, "EntityGibZombieVillager", IdUtil.getNextEntityID());
         registry.register(EntityGibZombie.class, MobDismembermentMod.MOD_ID, "EntityGibZombie", IdUtil.getNextEntityID());
         registry.register(EntityGibWitch.class, MobDismembermentMod.MOD_ID, "EntityGibWitch", IdUtil.getNextEntityID());
-//        registry.register(EntityGibIronGolem.class, MobDismembermentMod.MOD_ID, "EntityGibIronGolem", IdUtil.getNextEntityID());
-//        registry.register(EntityGibHorse.class, MobDismembermentMod.MOD_ID, "EntityGibHorse", IdUtil.getNextEntityID());
+        registry.register(EntityGibIronGolem.class, MobDismembermentMod.MOD_ID, "EntityGibIronGolem", IdUtil.getNextEntityID());
+        registry.register(EntityGibHorse.class, MobDismembermentMod.MOD_ID, "EntityGibHorse", IdUtil.getNextEntityID());
 //        registry.register(EntityGibDragon.class, MobDismembermentMod.MOD_ID, "EntityGibDragon", IdUtil.getNextEntityID());
     }
 }
