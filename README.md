@@ -14,8 +14,9 @@ Keep in mind that this mod isn't perfect yet, it has some known minor bugs and m
 - Test server compatibility
 - Add missing mob models support: EnderDragon, Giant Zombie + models from other mods if any important ones would be found
 - Add Bat wing parts gib, right now Bat drop only head gib and body gib
+- Split mod into 2 mods, 1st for client only as it is right now and 2nd for client and server so gib would be saved to world and would be interactable with blocks like Tripwire and Pressure Plate
+- gibs must rot instead of just fading away, e.g. Villager Head would slowly lose its color, (de)saturated, at some point it would switch texture to Villager Skull
 
 ### Long long looooong term plans:
-- Split mod into 2 mods, 1st for client only as it is right now and 2nd for client and server so gib would be saved to world and would be interactable with blocks like Tripwire and Pressure Plate
-- Mob Amputation mod: when mob attacked by player in specific area of model it could drop its gib part, for example player could attack Zombie into head with Battle Axe, and it would fall of with blood splashing from Zombie's neck and Zombie lowly losing health, when player attacks hand, Zombie would lose base damage, when leg attacked Zombie would either move slower ir fall on the ground and start crawling
 - Blood and Gore mod: blood particles, meat clump entities and many other things appear when entities get damaged, meat clump could replace some gib, hurt player loses blood
+- Mob Amputation mod: when mob attacked by player in specific area of model it could drop its gib part, for example player could attack Zombie into head with Battle Axe, and it would fall of with blood splashing from Zombie's neck and Zombie lowly losing health, when player attacks hand, Zombie would lose base damage, when leg attacked Zombie would either move slower ir fall on the ground and start crawling
